@@ -18,6 +18,18 @@ export default function Work() {
   const projects = [
     {
       id: 1,
+      title: "BillFlow",
+      desc: "A dark-mode B2B SaaS invoicing and tax compliance platform featuring a split-screen live A4 invoice editor, automated VAT/SSCL calculations, interactive KPI analytics, and one-click PDF export.",
+      tags: ["UI/UX Design", "Figma", "Next.js", "TypeScript", "FastAPI", "PostgreSQL"],
+      image: "/projects/billflow.png",
+      links: [
+        { label: "Live Deployment", url: "https://billflow-pink.vercel.app/" },
+        { label: "View Figma Design", url: "https://www.figma.com/design/mZjVMbRi7WmYGbPBsZf3lh/BillFlow?node-id=309-2189&t=QCXVykLoI5kc7DEX-1" },
+        { label: "GitHub Repository", url: "https://github.com/Sashin517/billflow" }
+      ]
+    },
+    {
+      id: 2,
       title: "Enterprise Hotel Management System",
       desc: "A B2B SaaS dashboard designed to unify fragmented hospitality operations with a highly intuitive global navigation sidebar and frictionless contextual modal overlays.",
       tags: ["UI/UX Design", "Figma", "SaaS", "B2B"],
@@ -27,7 +39,7 @@ export default function Work() {
       ]
     },
     {
-      id: 2,
+      id: 3,
       title: "LankaLawBot",
       desc: "A Generative AI legal assistant and secure Human-in-the-Loop (HITL) dashboard utilizing local RAG and structured LLM workflows for Sri Lankan legal research.",
       tags: ["UX Research", "Figma", "Next.js", "Python", "RAG", "PostgreSQL"],
@@ -39,7 +51,7 @@ export default function Work() {
       ]
     },
     {
-      id: 3,
+      id: 4,
       title: "EcoChange",
       desc: "A gamified cross-platform mobile application modernizing urban e-waste management with intuitive token-reward dashboards and cloud data synchronization.",
       tags: ["UI/UX Design", "Flutter", "Firebase", "Node.js"],
@@ -50,7 +62,7 @@ export default function Work() {
       ]
     },
     {
-      id: 4,
+      id: 5,
       title: "SAPSRI Web Platform",
       desc: "Owned full-lifecycle development for a live production domain, featuring automated GitHub Actions CI/CD pipelines for zero-downtime deployments and normalized MySQL schemas.",
       tags: ["Full-Stack", "JavaScript", "PHP", "MySQL", "CI/CD"],
@@ -61,7 +73,7 @@ export default function Work() {
       ]
     },
     {
-      id: 5,
+      id: 6,
       title: "Telco Customer Churn Engine",
       desc: "A containerized Python backend microservice integrating automated OpenAI reasoning pipelines to dynamically generate personalized retention actions from predictive model scores.",
       tags: ["Backend", "Python", "FastAPI", "Docker", "MLOps"],
